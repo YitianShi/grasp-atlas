@@ -2,7 +2,8 @@
  'use strict';
  const storageKey='grasp-atlas.removed.v1';
  const paperKey=p=>p.collectionKey||[p.conference,p.year,String(p.title).trim().toLowerCase().replace(/\s+/g,' ')].join('|');
- function catalogueRows(data){return [...data.rows,...(data.reviewBin?.rows||[])];}
+ // Later updates are appended after the review bin so download-state order and permanent IDs stay stable.
+ function catalogueRows(data){return [...data.rows,...(data.reviewBin?.rows||[]),...(data.appendedRows||[])];}
  function deletionBatches(data){return [data.reviewBin,...(data.deletionBatches||[])].filter(batch=>batch?.batchId);}
  function defaultDeletedIds(data){return new Set(deletionBatches(data).flatMap(batch=>batch.catalogueIds||[]));}
  function collectionOptions(data,rows){return {batches:deletionBatches(data).map(batch=>{const ids=new Set(batch.catalogueIds||[]);return {batchId:batch.batchId,defaultRemovedKeys:rows.filter(p=>ids.has(p.catalogueId)).map(paperKey)};})};}

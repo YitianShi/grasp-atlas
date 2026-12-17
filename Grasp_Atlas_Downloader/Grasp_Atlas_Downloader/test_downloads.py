@@ -106,12 +106,33 @@ class DownloadTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 d.seed(catalogue)
 
+    def test_appended_rows_follow_review_bin_and_extend_saved_state(self):
+        catalogue = {'rows': [dict(catalogueId=1, title='First', year=2026, conference='CoRL')],
+                     'reviewBin': {'batchId': 'bin', 'catalogueIds': [3], 'rows': [dict(catalogueId=3, title='Review', year=2026, conference='ICRA')]}}
+        with tempfile.TemporaryDirectory() as folder, patch.object(d, 'HERE', Path(folder)):
+            saved = d.seed(catalogue)
+            saved[0]['status'] = 'downloaded'
+            catalogue['appendedRows'] = [dict(catalogueId=5, title='Appended', year=2026, conference='RA-L',
+                                              url='https://arxiv.org/abs/2612.00001')]
+            fresh = d.seed(catalogue)
+            self.assertEqual([r['id'] for r in fresh], [1, 3, 5])
+            d.reconcile_catalogue(saved, fresh)
+            self.assertEqual([r['id'] for r in saved], [1, 3, 5])
+            self.assertEqual(saved[0]['status'], 'downloaded')
+            self.assertEqual(saved[2]['candidates'][0]['kind'], 'arxiv')
+            self.assertEqual([r['id'] for r in d.selected_rows(saved, catalogue)], [1, 5])
+            catalogue['appendedRows'][0]['catalogueId'] = 3
+            with self.assertRaises(ValueError):
+                d.seed(catalogue)
+
     def test_default_download_selection_excludes_review_bin(self):
         catalogue = json.loads((d.HERE/'catalogue.json').read_text(encoding='utf8'))
         rows = d.seed(catalogue)
-        self.assertEqual(len(rows), 710)
+        appended = len(catalogue.get('appendedRows', []))
+        self.assertEqual(len(rows), 710 + appended)
+        self.assertEqual([r['id'] for r in rows[710:]], [p['catalogueId'] for p in catalogue.get('appendedRows', [])])
         selected = d.selected_rows(rows, catalogue)
-        self.assertEqual(len(selected), 523)
+        self.assertEqual(len(selected), 523 + appended)
         removed = set(catalogue['reviewBin']['catalogueIds']) | set(catalogue['deletionBatches'][0]['catalogueIds'])
         self.assertEqual(d.default_deleted_ids(catalogue), removed)
         self.assertEqual(len(removed), 187)

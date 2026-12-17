@@ -3,7 +3,7 @@
   const conferenceVenues=['AAAI','ICLR','NeurIPS','CVPR','ICCV','ECCV','ICML','CoRL','ICRA','RSS'];
   const journalVenues=['RA-L','T-ASE','T-RO'];
   const conferences=[...conferenceVenues,...journalVenues];
-  const years=[2020,2021,2022,2023,2024,2025,2026];
+  const years=[2020,2021,2022,2023,2024,2025,2026,2027];
   const topics=[
     {id:'dexterous',label:'灵巧手抓取',pattern:/灵巧|多指/},
     {id:'pose',label:'6-DoF / 位姿',pattern:/[67]-DoF|6D|旋转表示/},

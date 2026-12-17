@@ -1,5 +1,5 @@
 window.GRASP_DATA = {
-  "asOf": "2026-11-12",
+  "asOf": "2026-12-17",
   "rows": [
     {
       "conference": "AAAI",
@@ -28276,11 +28276,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11685330/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Role-Aware Multi-View Perception for Mobile Manipulators With Heterogeneous Camera Configurations",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
       "https://ieeexplore.ieee.org/document/11733307/"
     ],
     [
@@ -28308,11 +28308,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11669976/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Human–Multi-Robot Cable-Suspended Manipulation With Manipulability Optimization",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
       "https://ieeexplore.ieee.org/document/11743883/"
     ],
     [
@@ -28356,11 +28356,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11685315/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Deployable Onboard Vision-Based Pick-and-Place Automation System for Unstructured Environments",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
       "https://ieeexplore.ieee.org/document/11745984/"
     ],
     [
@@ -28380,11 +28380,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11661728/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Robust Hybrid Diffusion: Unifying Task Space and Joint Space for Robot Manipulation",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
       "https://ieeexplore.ieee.org/document/11740676/"
     ],
     [
@@ -28412,11 +28412,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11675961/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Contact-Aware Incremental Model Predictive Control for an Underactuated Aerial Manipulator",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
       "https://ieeexplore.ieee.org/document/11763458/"
     ],
     [
@@ -28468,11 +28468,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11669965/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main task is handover, dexterous manipulation, deformation/topology, teleoperation or a broader manipulation workflow; a grasp is an intermediate action or prior.",
       "https://ieeexplore.ieee.org/document/11746011/"
     ],
     [
@@ -28500,19 +28500,19 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11669953/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "A Real-Sim-Real Loop Framework for Generalizable Robotic Policy Transfer",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
       "https://ieeexplore.ieee.org/document/11740689/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "SemAnCorr: Sem antic An chored Corr espondence for Zero-Shot Manipulation Skill Transfer",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
       "https://ieeexplore.ieee.org/document/11749574/"
     ],
     [
@@ -28652,11 +28652,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11726871/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Real-Time Conformal-Seeded Hybrid Inverse Kinematics for Offset Redundant Manipulators",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
       "https://ieeexplore.ieee.org/document/11753961/"
     ],
     [
@@ -28668,11 +28668,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11716118/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "MANTA: A Rideable Mobile Manipulator Equipped With a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
       "https://ieeexplore.ieee.org/document/11792957/"
     ],
     [
@@ -28684,11 +28684,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11789711/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "Development of a High-Payload Tendon-Driven Manipulator Based on Differential Cable-Slider Mechanisms",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
       "https://ieeexplore.ieee.org/document/11789732/"
     ],
     [
@@ -28700,11 +28700,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11769968/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "RWM-Guided Path Planning for Configuration Transitions of Cable-Driven Hyper-Redundant Manipulators",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
       "https://ieeexplore.ieee.org/document/11782673/"
     ],
     [
@@ -28748,35 +28748,35 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11789659/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "MoMaBond: Bridging Navigation and Manipulation Through Object-Centric Alignment",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
       "https://ieeexplore.ieee.org/document/11763473/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "StableIDM: Robust Inverse Dynamics for Robot Manipulation Under Manipulator Truncation",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
       "https://ieeexplore.ieee.org/document/11743832/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "A 2 MoE-DP: Asymmetric and Adaptive Mixture-of-Experts Diffusion Policy for Multitask Robotic Manipulation",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
       "https://ieeexplore.ieee.org/document/11753974/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "MLLM-Afford: Grounding 3D Affordances for Embodied Robots via Multimodal Large Language Models",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
       "https://ieeexplore.ieee.org/document/11792637/"
     ],
     [
@@ -28796,11 +28796,11 @@ window.GRASP_DATA = {
       "https://ieeexplore.ieee.org/document/11763463/"
     ],
     [
-      "待核对",
+      "排除",
       "RA-L",
       2026,
       "DiffusionPack: Offline Bin Packing With Custom Human Preferences",
-      "A grasp-specific contribution or actual grasp-related experiment has not been independently verified from the retrieved primary sources.",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
       "https://ieeexplore.ieee.org/document/11789731/"
     ],
     [
@@ -29194,6 +29194,598 @@ window.GRASP_DATA = {
       "Fast and Robust Visuomotor Riemannian Flow Matching Policy",
       "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
       "https://www.dfki.de/en/web/research/projects-and-publications/publication/16338"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "3D Gaussian Digital Twins for View-Robust 3D Visuomotor Policy Learning on Articulated Objects",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11740660/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "A Mechanism-Based Variable-Stiffness Gripper With Trapezoidal Leaf-Spring",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
+      "https://ieeexplore.ieee.org/document/11841666/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "A Novel Soft Gripper Based on Omnidirectional Soft Fingers with a Multi-Material Framework",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
+      "https://ieeexplore.ieee.org/document/11821370/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11841663/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "AnyTask: an Automated Task and Data Generation Framework for Advancing Sim-to-Real Policy Learning",
+      "The main contribution is a general manipulation platform, benchmark, data engine or demonstration framework rather than a grasp-specific method or benchmark.",
+      "https://ieeexplore.ieee.org/document/11841691/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "BrickCraft: Visuomotor Skill Composition With Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11839603/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "BrickSim: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies",
+      "The main contribution is a general manipulation platform, benchmark, data engine or demonstration framework rather than a grasp-specific method or benchmark.",
+      "https://ieeexplore.ieee.org/document/11828241/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "Closed-Form 6-DoF Pose Estimation of Medical Tools via Gradiometer-Based Electromagnetic Localization System",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11782759/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "CoReTac: Diffusion-Referenced Predictive Tactile Regulation for Precision Contact-Rich Manipulation",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11831603/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "CRAFT: Contact-Regulated Activation for Force-Gated Tactile Fusion in Contact-Rich Robotic Manipulation",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11829810/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Cross-Object Hand Adaptation for Demonstration Augmentation in Dexterous Manipulation",
+      "The main contribution is a general manipulation platform, benchmark, data engine or demonstration framework rather than a grasp-specific method or benchmark.",
+      "https://ieeexplore.ieee.org/document/11831637/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Deformable In-Hand Slip-Aware Tactile Sensor With Integrated Velocity Sensing, Force/Torque and Pressure Map Estimation",
+      "按用户标题关键词排除：deformable。",
+      "https://ieeexplore.ieee.org/document/11730493/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Design and Experimental Validation of an Adaptive Motion Control Framework for Underwater Manipulator Grasping",
+      "按用户标题关键词排除：underwater。",
+      "https://ieeexplore.ieee.org/document/11839598/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Design and Implementation of a Compliant Gripper for Single-Axis Multi-Hole Assembly",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
+      "https://ieeexplore.ieee.org/document/11829791/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Design and Modeling of a Torsional-Dexterity Continuum Robot for Arthroscopy",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11839597/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Diffusion-Based Augmentation With Reward-Guided Truncation for Visuomotor Policy Generalization",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11743829/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Direction-Preserving 6D Impedance Control Using Observer-Based Extended Unit Quaternion",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11745878/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Efficient Adaptation of Dense Object Descriptors With Application to CAD-to-Real Robotic Grasping",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
+      "https://ieeexplore.ieee.org/document/11829558/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "FA-RDP: A Frequency-Adaptive Reactive Diffusion Policy for Contact-Rich Manipulation",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11839614/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Generalizable Robotic Manipulation With Spatially-Aware Latent Flow Matching",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11839634/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Interaction-Reactive Compliant Manipulation Control of Soft Objects with Unknown Heterogeneous Deformation",
+      "Soft/deformable-object manipulation is excluded by the 2026-11-12 soft-grasping scope.",
+      "https://ieeexplore.ieee.org/document/11802945/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "IRIS: Inverse Dynamics From Random Exploration With Eye-in-Hand Sensing",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11839610/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "KineSAM: Active Kinematic Correction of SAM 2 for Zero-Shot Dynamic Eye-in-Hand Manipulation",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
+      "https://ieeexplore.ieee.org/document/11829557/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Dexterous Manipulation Learning",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
+      "https://ieeexplore.ieee.org/document/11831262/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Learning Force-Regulated Robotic Manipulation With a Low-Cost Tactile-Force-Controlled Gripper",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11829820/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Learning Panorama-Aware VLA for Mobile Manipulation with Whole-Body Teleoperation",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11831631/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "M$^{2}$-UGA: A Memory-Augmented Understanding-Generation-Action Framework for Multi-Stage Long-Horizon Robotic Manipulation",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11839633/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Magflow: Differentiable Simulation of Industrial-Grade 6D Magnetic Levitation",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11831020/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "MetaCALVIN: Feedback-Conditioned Behavioral Distillation for Long-Horizon Manipulation",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11806718/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "MoQ: Improving Vision-Language-Action Policies with Object Detection Auxiliary Learning for Robotic Manipulation",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11831614/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "PAC-DP: PAC-Bayesian Diffusion Policy Learning",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11839626/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "Pick Your Moments: Motion-Aware Speed Adaptation for Fast VLA Execution",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11807965/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11831256/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Projection-Retraction MPPI: Exact Command-Space Constraint-Manifold Control for Manipulators",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11831264/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Push-and-Reach: Penetration-Bounded Dual-Arm Planning in Cluttered Canopies",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11839591/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "Robust Gravity Compensation for CDPR-Based Ground Validation of Space Manipulators via Actuation-Efficient Joint-Cable Allocation",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11802926/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "SIRo Digit: A Simple Dexterous Robot Finger with Variable Stiffness",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
+      "https://ieeexplore.ieee.org/document/11831613/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "Sparse-Contact Hypothesis Generation for Tactile 6D Object Pose Estimation via Correspondence Graph Optimization",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11802946/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "Task Editing for Generalizable 3D Visuomotor Policy Learning",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11789654/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "TriPer: Active Perception for Robotic Manipulation Via Trifunctional and Persistent Scene Modeling",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
+      "https://ieeexplore.ieee.org/document/11839594/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "TVtag: VisuoTactile Marker for High-accuracy Pose Estimation for Robotic Manipulation",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11821395/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Visual Affordance Priors for Generalizable Garment Flattening",
+      "Garment/cloth handling is outside the current scope.",
+      "https://ieeexplore.ieee.org/document/11831644/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Way-Tu: Geometry-Aware Tool Selection and Manipulation Using Waypoint Representations",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11831642/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "µ-Tac: A Biomimetic Fingertip Visuotactile Sensor Enables 3D Force Detection Capabilities in Dexterous Robotic Hand",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11794156/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Broad Reinforcement Learning-Based Prescribed Performance Control for Robotic Manipulators",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11822141/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "DOLBi: Demonstration-Based Object-Centric Learning for Bimanual Manipulation",
+      "按用户标题关键词排除：bimanual。",
+      "https://ieeexplore.ieee.org/document/11841169/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Double Closed-Loop Control for a 3-PSS Pneumatic Parallel Manipulator With Rodless Cylinders Under Cross-Coupling and Friction Disturbances",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11793697/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "DronePoseFormer: Motion-Aware Temporal Transformer for Monocular AAV 6-D Pose Estimation",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11796582/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Enhancing Resilience Against False Data Injection Attacks in Multi-Manipulator Systems",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11820822/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Physics-Guided Dual-Pathway Detection of Command Manipulation in Differential-Drive Robots: A Recording-Date Evaluation",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11816440/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Predefined-Time Funnel-Constrained Adaptive Sliding Mode Control for Deep-Sea Hydraulic Manipulators With Full-State Constraints",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11820823/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Prescribed-Performance Repetitive Motion Planning for Redundant Manipulators Using Fixed-Time Zeroing Neural Networks",
+      "The main contribution is general motion/task planning, transport, controller design, placement or manipulation after acquisition; grasp generation or acquisition is not the main research question.",
+      "https://ieeexplore.ieee.org/document/11816722/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "Programmable PCB Coil Array System for Parallel Multi-Robot Magnetic Manipulation in Diverse Environments",
+      "主要研究对象与机器人抓取论文收录范围不一致。",
+      "https://ieeexplore.ieee.org/document/11829236/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "TacSE3: Constrained SE(3) Motion Estimation From Low-Texture Visuotactile Images for In-Gripper Tracking and Compensation",
+      "触觉、接触力或相关反馈研究，超出非触觉抓取收录范围。",
+      "https://ieeexplore.ieee.org/document/11802999/"
+    ],
+    [
+      "排除",
+      "T-ASE",
+      2026,
+      "TransFresnel: Fresnel-Inspired Gaussian Splatting with Dispersion-Aware Loss Weighting for Transparent Object Reconstruction",
+      "The main contribution is reconstruction, depth, segmentation, object pose, correspondence, representation or general affordance perception. Grasping is a downstream application rather than the main contribution.",
+      "https://ieeexplore.ieee.org/document/11814021/"
+    ],
+    [
+      "排除",
+      "T-RO",
+      2026,
+      "Compliant In-Hand Rolling Manipulation Using Tactile Sensing",
+      "The study concerns in-hand manipulation or continuous in-hand rotation.",
+      "https://ieeexplore.ieee.org/document/11821005/"
+    ],
+    [
+      "排除",
+      "T-RO",
+      2026,
+      "Decompose and Reorganize: Planning with Primitives and Visuomotor Policies Learned from Demonstrations",
+      "The main contribution is general robot learning, VLA/diffusion/visuomotor policy, skill learning or manipulation. The presence of a grasp/pick-and-place experiment does not establish a grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11806021/"
+    ],
+    [
+      "排除",
+      "T-RO",
+      2026,
+      "DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation",
+      "按用户要求排除机器人硬件设计类研究：夹爪、机械手、软体机构、执行器、传感器或辅助装置的设计、协同设计及硬件验证。",
+      "https://ieeexplore.ieee.org/document/11821031/"
+    ],
+    [
+      "排除",
+      "T-RO",
+      2027,
+      "How Dexterous Is Your Robotic Hand? A Model-Based Approach for In-Hand Manipulation and Dexterity Evaluation",
+      "The study concerns in-hand manipulation or continuous in-hand rotation.",
+      "https://ieeexplore.ieee.org/document/11803135/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "A Continuous-Flow Three-Axis Gimbal With Unbounded Rotations for Omnidirectional Control of Observation Angle of Living Organisms Within a Transparent Spherical Enclosure",
+      "Observation-angle gimbal hardware for living organisms in an enclosure; not robot grasp research.",
+      "https://ieeexplore.ieee.org/document/11743781/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Action Contracts: A Model-Relative Intermediate Representation for Pre-Execution Verification of Task-Space Manipulation",
+      "Pre-execution verification of general task-space manipulation contracts; not grasp prediction, acquisition or grasp-specific control.",
+      "https://ieeexplore.ieee.org/document/11843941/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "Decoupling Physical and Kinematic Transparency in a Lower-Limb Exoskeleton: Effects of Transparent Control Methods on Gait Adaptation Strategies",
+      "Lower-limb exoskeleton control and gait adaptation; not robot grasp research.",
+      "https://ieeexplore.ieee.org/document/11797587/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Design and Validation of an Integrated Robot-Assisted Micromanipulator for Transoral Laser Microsurgery",
+      "Micromanipulator hardware for transoral laser microsurgery; excluded hardware design and no grasp-primary evidence.",
+      "https://ieeexplore.ieee.org/document/11843919/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Dynamic Performance and Physical Interaction of a 6-DOF Hybrid Cable-Driven Parallel Manipulator",
+      "Cable-driven parallel manipulator mechanism and dynamic performance; excluded robot hardware design.",
+      "https://ieeexplore.ieee.org/document/11843928/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "GORDON: Graph-Based Object-Centric Rewards for Decomposition of Long-Horizon Manipulation",
+      "Object-centric reward decomposition for long-horizon manipulation; general policy learning rather than grasp-primary research.",
+      "https://ieeexplore.ieee.org/document/11849463/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "MAGIC: Multi-Agent Graph Reinforcement Learning for Efficient Constrained-FoV Search-and-Capture in Unknown Branching Environments",
+      "Multi-agent search and capture in branching environments; not robot object grasping.",
+      "https://ieeexplore.ieee.org/document/11829812/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation",
+      "Memory-augmented diffusion policy for general state-ambiguous manipulation; no grasp-primary evidence.",
+      "https://ieeexplore.ieee.org/document/11843945/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "MINERVA: A Programmable Multi-Coil Micro-Electromagnetic Platform for Endoluminal Manipulation",
+      "Electromagnetic microrobotic platform for endoluminal manipulation; excluded hardware/platform design.",
+      "https://ieeexplore.ieee.org/document/11843906/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2027,
+      "MPPI-Based Informative Trajectory Planning for Search and Capture of Drifting Targets With ASVs",
+      "Informative ASV trajectory planning for drifting-target capture; not robot object grasping.",
+      "https://ieeexplore.ieee.org/document/11792585/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Real-Time Whole-Body Motion Planning for Mobile Manipulators Carrying Arbitrarily Shaped Payloads Via Kinematically-Coupled SVSDF",
+      "Whole-body motion planning for mobile manipulators carrying payloads; general post-grasp transport rather than grasp acquisition.",
+      "https://ieeexplore.ieee.org/document/11843903/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Reconstructing Intermittent Swimming Gaits from Acceleration Trials for Energy-Efficient Robotic Fish",
+      "Robotic-fish swimming gait reconstruction; unrelated to scene reconstruction for grasping.",
+      "https://ieeexplore.ieee.org/document/11849450/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Stage-Structured Multimodal Reasoning for Dexterous Robotic Manipulation",
+      "The indexed publisher abstract describes general multi-stage dexterous manipulation, including tactile and force residual feedback; excluded tactile-input policies and no grasp-primary contribution.",
+      "https://ieeexplore.ieee.org/document/11843923/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Task-Aware Modality Selection for Multimodal VLA in Robotic Manipulation",
+      "Modality selection for general multimodal vision-language-action manipulation policies; no grasp-primary evidence.",
+      "https://ieeexplore.ieee.org/document/11846080/"
+    ],
+    [
+      "排除",
+      "RA-L",
+      2026,
+      "Visual Compensation for Proprioceptive Discrepancies in Dexterous Teleoperation: A Controlled Human Study in Virtual Environments",
+      "The indexed publisher abstract studies hand-tracking discrepancies and visual compensation in virtual teleoperation, including cube rotation; general human-factor teleoperation study, not grasp-primary research.",
+      "https://ieeexplore.ieee.org/document/11843901/"
     ]
   ],
   "resourceCoverage": {
@@ -36542,5 +37134,576 @@ window.GRASP_DATA = {
     "defaultDeleted": 187,
     "defaultVisibleDirect": 519,
     "defaultVisibleRelated": 4
+  },
+  "appendedRows": [
+    {
+      "catalogueId": 780,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "DexGS: Learning Dynamic Dexterous Grasping Via Large-Scale Reverse Trajectory Pre-Training",
+      "type": "灵巧手抓取 · 数据集与基准 · 抓取策略与控制",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11839636/",
+      "doi": "10.1109/lra.2026.3761662",
+      "journalName": "IEEE Robotics and Automation Letters",
+      "venueUrl": "https://doi.org/10.1109/lra.2026.3761662",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/lra.2026.3761662",
+        "checkedAt": "2026-12-14",
+        "recordCreatedAt": "2026-12-09T20:06:00Z",
+        "recordDepositedAt": "2026-12-10T20:04:28Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-8"
+      },
+      "journalMetadataVerifiedAt": "2026-12-14",
+      "status": "Early Access",
+      "citation": "IEEE Robotics and Automation Letters, 2026, pp. 1-8",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. Dynamic multi-fingered grasp data synthesis (backward planning from verified static grasps) and grasp pre-training verified against the author preprint; real-robot tests cover tabletop grasping and human-to-robot handover without an explicit target grasp. Window membership uses first metadata registration (early access), which is not automatically an exact first-online publication date. Public preprints can differ from the journal manuscript.",
+      "abstract": "Dynamic multi-fingered grasping is limited by scarce sequence data and costly planning in high-DoF hand-arm spaces. Synthesizing such data via forward-chaining reinforcement learning often exploits simulation loopholes, yielding unnatural and physically unexecutable hand configurations. To circumvent these limitations, we introduce the Reverse Trajectory Strategy (RTS), an efficient data synthesis framework that generates physically feasible sequences by planning backward from verified, high-quality static grasps. Utilizing RTS, we develop DexGS, a large-scale synthetic dataset of 5 million dynamic multi-fingered grasp-approaching trajectories. To bridge the sim-to-real gap, we propose a pre-training scheme utilizing DexGS. Experimental results demonstrate that pre-training on our synthesized dynamic priors reduces reliance on real-world data -- fine-tuning with 25% of human demonstrations outperforms baselines trained entirely from scratch on full real-world datasets. Furthermore, we develop a goal-free adaptation of MotionNet and deploy it on physical hardware after fine-tuning on the full RealDex set for both tabletop grasping and human-to-robot handover without an explicit target grasp. Code and data are available at https://github.com/wmtlab/DexGS .",
+      "abstractStatus": "available",
+      "abstractSource": "https://arxiv.org/abs/2612.18062v1",
+      "abstractKind": "preprint",
+      "abstractProvider": "arXiv",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-14",
+      "preprintUrl": "https://arxiv.org/abs/2612.18062v1",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Fuqiang Zhao",
+        "Wenjun Zhu",
+        "Qian Liu"
+      ],
+      "resources": {
+        "code": [
+          "https://github.com/wmtlab/DexGS"
+        ],
+        "engines": [],
+        "datasets": [
+          "DexGS (5M synthetic dynamic grasp-approaching trajectories)",
+          "RealDex"
+        ],
+        "codeNote": "",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "",
+        "verifiedAt": "2026-12-14",
+        "sources": [
+          "https://arxiv.org/abs/2612.18062v1",
+          "https://github.com/wmtlab/DexGS",
+          "https://ieeexplore.ieee.org/document/11839636/",
+          "https://api.crossref.org/works/10.1109/lra.2026.3761662"
+        ]
+      }
+    },
+    {
+      "catalogueId": 781,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "GraspGraphNet: Graph-Structured Multi-Embodiment Dexterous Grasp Generation",
+      "type": "灵巧手抓取 / 生成与优化 / 迁移与泛化",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11829803/",
+      "doi": "10.1109/lra.2026.3761266",
+      "journalName": "IEEE Robotics and Automation Letters",
+      "venueUrl": "https://doi.org/10.1109/lra.2026.3761266",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/lra.2026.3761266",
+        "checkedAt": "2026-12-14",
+        "recordCreatedAt": "2026-12-07T20:13:27Z",
+        "recordDepositedAt": "2026-12-09T20:18:40Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-8"
+      },
+      "journalMetadataVerifiedAt": "2026-12-14",
+      "status": "Early Access",
+      "citation": "IEEE Robotics and Automation Letters, 2026, pp. 1-8",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. Cross-embodiment dexterous grasp generation (terminal palm pose and joint configuration via conditional flow matching over URDF-derived hand graphs) verified against the author preprint and project page. Window membership uses first metadata registration (early access), which is not automatically an exact first-online publication date. Public preprints can differ from the journal manuscript.",
+      "abstract": "Dexterous grasp generation across robot hands is challenging because hands differ in kinematic topology, actuation dimensions, and native command spaces. We introduce GraspGraphNet, a topology-aware grasp generation framework that represents each hand as a URDF-derived kinematic graph and directly generates executable palm poses and joint configurations. GraspGraphNet combines hierarchical object surface encoding, differentiable forward kinematics, and dynamic world-edge message passing to model evolving robot-object interactions. It applies conditional flow matching directly in executable palm-pose and joint-state space, avoiding post-processing optimization, inverse kinematics, and retargeting. Using a shared model trained on Barrett Hand, Allegro Hand, and Shadow Hand, GraspGraphNet achieves an average success rate of 83.48% with 40ms inference time per grasp on a 40-object benchmark. Without retraining, the same model achieves 72.70% success on controlled finger-removal variants, demonstrating robustness to hand-topology variations. These results suggest that graph-structured hand representations can effectively support dexterous grasp generation across robot hands with different kinematic structures. Project: https://lysees.github.io/graspgraphnet-page",
+      "abstractStatus": "available",
+      "abstractSource": "https://arxiv.org/abs/2607.11031v1",
+      "abstractKind": "preprint",
+      "abstractProvider": "arXiv",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-14",
+      "preprintUrl": "https://arxiv.org/abs/2607.11031v1",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Yeonseo Lee",
+        "Taeyeop Lee",
+        "Hyosup Shin",
+        "Guebin Hwang",
+        "Sungho Jo"
+      ],
+      "resources": {
+        "code": [],
+        "engines": [],
+        "datasets": [],
+        "codeNote": "作者项目页标注 Coming Soon",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "未核实（已查来源未确认）",
+        "verifiedAt": "2026-12-14",
+        "sources": [
+          "https://arxiv.org/abs/2607.11031v1",
+          "https://lysees.github.io/graspgraphnet-page",
+          "https://ieeexplore.ieee.org/document/11829803/",
+          "https://api.crossref.org/works/10.1109/lra.2026.3761266"
+        ]
+      }
+    },
+    {
+      "catalogueId": 782,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "MANGO-Grasp: Mahalanobis Fields Over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping",
+      "type": "灵巧手抓取 / 生成与优化 / 迁移与泛化",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11839606/",
+      "doi": "10.1109/lra.2026.3761214",
+      "journalName": "IEEE Robotics and Automation Letters",
+      "venueUrl": "https://doi.org/10.1109/lra.2026.3761214",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/lra.2026.3761214",
+        "checkedAt": "2026-12-14",
+        "recordCreatedAt": "2026-12-09T20:11:55Z",
+        "recordDepositedAt": "2026-12-10T20:06:15Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-8"
+      },
+      "journalMetadataVerifiedAt": "2026-12-14",
+      "status": "Early Access",
+      "citation": "IEEE Robotics and Automation Letters, 2026, pp. 1-8",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. Cross-embodiment dexterous grasp synthesis with anisotropic Mahalanobis hand-object interaction fields, per the indexed publisher abstract and author project page. The author preprint (arXiv:2608.02014, identical title and author list) supplies the local full text and can differ from the journal manuscript. Window membership uses first metadata registration (early access), which is not automatically an exact first-online publication date.",
+      "abstract": "Cross-embodiment dexterous grasping aims to synthesize stable grasps across heterogeneous multi-fingered hands with little or no embodiment-specific tuning. Existing interaction-centric methods achieve promising results, but their object representations often underrepresent local surface geometry, hand descriptors do not explicitly capture both morphology and kinematics, and hand–object interaction modeling is typically isotropic. We propose MANGO-Grasp, an anisotropic interaction framework that represents objects as geometry-oriented 3D Gaussian primitives to better preserve local surface geometry, and encodes hands into pretrained descriptors that capture both morphology and kinematics. Hand–object interaction is modeled using anisotropic Mahalanobis fields that reflect the directional nature of contact and guide a shared optimization for grasp realization across embodiments. On the CMAP and MultiGripperGrasp benchmarks, MANGO-Grasp outperforms the strongest seen-hand baseline by up to 8.24 percentage points in simulation. It also transfers zero-shot to the unseen SharpaWave hand, improving over the strongest zero-shot baseline by up to 16.57 percentage points, and achieves 86% success in real-world experiments. The code and additional materials are available at https://connor-zh.github.io/MANGO-Grasp/.",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7172406880",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-14",
+      "preprintUrl": "https://arxiv.org/abs/2608.02014v3",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Heng Zhang",
+        "Kevin Yuchen Ma",
+        "Mike Zheng Shou",
+        "Weisi Lin",
+        "Yan Wu"
+      ],
+      "resources": {
+        "code": [],
+        "engines": [],
+        "datasets": [
+          "CMAP benchmark",
+          "MultiGripperGrasp"
+        ],
+        "codeNote": "作者项目页标注 Coming Soon",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "",
+        "verifiedAt": "2026-12-14",
+        "sources": [
+          "https://openalex.org/W7172406880",
+          "https://arxiv.org/abs/2608.02014v3",
+          "https://connor-zh.github.io/MANGO-Grasp/",
+          "https://ieeexplore.ieee.org/document/11839606/",
+          "https://api.crossref.org/works/10.1109/lra.2026.3761214"
+        ]
+      }
+    },
+    {
+      "catalogueId": 783,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "Few-Shot Adaptive Grasping of Multiple Irregular Objects via Meta-Learning Action Correction",
+      "type": "抓取策略与控制 · 迁移与泛化",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11839620/",
+      "doi": "10.1109/lra.2026.3761671",
+      "journalName": "IEEE Robotics and Automation Letters",
+      "venueUrl": "https://doi.org/10.1109/lra.2026.3761671",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/lra.2026.3761671",
+        "checkedAt": "2026-12-14",
+        "recordCreatedAt": "2026-12-09T20:12:23Z",
+        "recordDepositedAt": "2026-12-10T20:10:34Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-8"
+      },
+      "journalMetadataVerifiedAt": "2026-12-14",
+      "status": "Early Access",
+      "citation": "IEEE Robotics and Automation Letters, 2026, pp. 1-8",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. Few-shot adaptive grasping policy (SAC base policy, meta-learned residual action correction, RGB student distillation) per the indexed publisher abstract. The abstract targets underwater grasping; the user keyword rule excludes literal title matches only and the title contains no such keyword, so it is retained as a boundary case. Full text not checked. Window membership uses first metadata registration (early access), which is not automatically an exact first-online publication date.",
+      "abstract": "The geometric differences of irregular objects create target specific grasping requirements, while the underwater environment limits the acquisition of high quality perception and sufficient interactive feedback. These factors jointly increase the difficulty of grasping across different objects and adapting actions from limited interaction feedback. In this paper, we propose a few-shot adaptive grasping method based on meta-learning action correction. First, we build a multi-object Soft Actor-Critic grasping policy. On this basis, we introduce a meta-learning-based residual action module to correct the base SAC actions for different objects using limited grasping feedback. Meanwhile, we design a geometry-guided module to exploit point cloud information available in simulation. We further design an RGB-based student policy through knowledge distillation, allowing the student to approximate the teacher's geometry-guided correction capability using only monocular visual input. This student policy enables deployment from geometry-informed simulation to RGB-only real-world scenarios without requiring point cloud input. Our method does not require predefined grasp points or complete geometric models of target objects, making it practical for underwater applications. Simulation and experimental results demonstrate that our method improves grasping success rate and multi-object adaptability.",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7249752424",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-14",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Feiyu Ma",
+        "Weisheng Yan",
+        "Xinxin Guo",
+        "Shouxu Zhang",
+        "Rongxin Cui"
+      ],
+      "resources": {
+        "code": [],
+        "engines": [],
+        "datasets": [],
+        "codeNote": "未核实公开仓库",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "未核实（已查来源未确认）",
+        "verifiedAt": "2026-12-14",
+        "sources": [
+          "https://openalex.org/W7249752424",
+          "https://ieeexplore.ieee.org/document/11839620/",
+          "https://api.crossref.org/works/10.1109/lra.2026.3761671"
+        ]
+      }
+    },
+    {
+      "catalogueId": 784,
+      "conference": "T-ASE",
+      "year": 2026,
+      "title": "KGTR: A Keypoint Grasp Transformer with Plane-Aware Differentiable PnP for Parallel-Jaw Robotic Grasp Detection",
+      "type": "6-DoF / 位姿 · 视觉抓取感知",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11829826/",
+      "doi": "10.1109/tase.2026.3760791",
+      "journalName": "IEEE Transactions on Automation Science and Engineering",
+      "venueUrl": "https://doi.org/10.1109/tase.2026.3760791",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/tase.2026.3760791",
+        "checkedAt": "2026-12-14",
+        "recordCreatedAt": "2026-12-07T20:14:22Z",
+        "recordDepositedAt": "2026-12-09T20:13:40Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-1"
+      },
+      "journalMetadataVerifiedAt": "2026-12-14",
+      "status": "Early Access",
+      "citation": "IEEE Transactions on Automation Science and Engineering, 2026, pp. 1-1",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. Parallel-jaw 6-DoF grasp detection from RGB-D keypoints with a differentiable plane-aware PnP module, per the indexed publisher abstract. Full text not checked. Window membership uses first metadata registration (early access), which is not automatically an exact first-online publication date.",
+      "abstract": "6-DoF grasping is a critical yet challenging task in robotic manipulation. Recent point cloud-based methods often suffer from performance degradation due to sparsity and noise, while keypoint-based approaches with RGB-D input show promise by leveraging geometric and visual cues. However, a key bottleneck remains in bridging the gap between visual perception and geometric reasoning, as existing keypoint-based methods rely on non-differentiable Perspective-n-Point (PnP) solvers that interrupt gradient flow and prevent the consistency between 2D keypoints and 3D grasp poses. To address this intrinsic inconsistency, we propose a novel Keypoint Grasp TRansformer (KGTR) framework that unifies keypoint prediction and pose estimation within a geometry-consistent, fully differentiable optimization pipeline. First, we cast grasp keypoint generation into a set prediction problem and construct a Transformer-based network to produce diverse grasp hypotheses. Second, we design a plane-aware differentiable PnP module that jointly optimizes 2D keypoints and 3D grasp poses through end-to-end gradient backpropagation. Building upon a differentiable PnP formulation, the module further incorporates IPPE-based initialization and coplanarity regularization to explicitly handle the planar geometry of parallel-jaw grippers, achieving stable and geometry-consistent 6-DoF pose recovery. This unified design establishes a compact yet effective pipeline that directly maps RGB-D input to accurate 6-DoF grasp predictions. Extensive experiments indicate that our proposed KGTR achieves superior performance on benchmark datasets. Furthermore, physical experiments demonstrate the practical feasibility of our KGTR on real-world objects.",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7247596021",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-14",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Yizhe Liu",
+        "Tong Jia",
+        "Bo-Yuan Liu",
+        "Jiahui Wei",
+        "Bowen Ma",
+        "Haoran Wang"
+      ],
+      "resources": {
+        "code": [],
+        "engines": [],
+        "datasets": [],
+        "codeNote": "未核实公开仓库",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "未核实（已查来源未确认）",
+        "verifiedAt": "2026-12-14",
+        "sources": [
+          "https://openalex.org/W7247596021",
+          "https://ieeexplore.ieee.org/document/11829826/",
+          "https://api.crossref.org/works/10.1109/tase.2026.3760791"
+        ]
+      }
+    },
+    {
+      "catalogueId": 785,
+      "conference": "T-ASE",
+      "year": 2026,
+      "title": "Dynamic Human-to-Robot Handovers for Five-finger Robotic Hands",
+      "type": "灵巧手抓取 · 抓取策略与控制",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11812582/",
+      "doi": "10.1109/tase.2026.3756974",
+      "journalName": "IEEE Transactions on Automation Science and Engineering",
+      "venueUrl": "https://doi.org/10.1109/tase.2026.3756974",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/tase.2026.3756974",
+        "checkedAt": "2026-12-14",
+        "recordCreatedAt": "2026-11-25T20:28:05Z",
+        "recordDepositedAt": "2026-11-26T20:13:10Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-1"
+      },
+      "journalMetadataVerifiedAt": "2026-12-14",
+      "status": "Early Access",
+      "citation": "IEEE Transactions on Automation Science and Engineering, 2026, pp. 1-1",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. Real-time grasp generation, selection and adjustment for five-finger hands during static and dynamic human-to-robot handover, per the indexed publisher abstract. Grasp configuration is the central output, consistent with retained handover-grasping records such as DexH2R and Fed-HANet. Full text not checked. Window membership uses first metadata registration (early access), which is not automatically an exact first-online publication date.",
+      "abstract": "Human-to-robot handover is a typical robotic manipulation, especially in humanoid robot applications. With the increasing complexity of operational tasks, employing a five-finger dexterous hand as an end-effector is of great significance for enhancing the efficiency of human-robot collaboration. However, achieving stable grasp control of high-degree-of-freedom dexterous hands and ensuring their fast response in dynamic task environments remain critical challenges that urgently need to be addressed. In this paper, we propose a dynamic human-to-robot handover framework with a low-speed and high-speed loop structure to generate and adjust grasp configurations in real-time, enabling adaptation to arbitrary dynamic motions. The framework employs an image processing module to identify and segment various unseen objects, and a grasp generation and selection module to generate grasp configurations suitable for five-finger robotic hands with various types. Based on 12 objects from synthetic grasp dataset and 26 unseen objects, the overall success rate in static and dynamic human-to-robot handover experiments under different posture conditions are 93.1% and 91%, respectively. The results validate the rapidity, stability, and robustness of the proposed framework. We believe that this framework can advance the development of intelligent robotic systems for five-finger dexterous hands and promote their applications in the field of human-robot interaction.",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7239751112",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-14",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Yisheng Yin",
+        "Zelin Chen",
+        "Yiming Ouyang",
+        "Shiwu Zhang",
+        "Hu Jin"
+      ],
+      "resources": {
+        "code": [],
+        "engines": [],
+        "datasets": [],
+        "codeNote": "未核实公开仓库",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "未核实（已查来源未确认）",
+        "verifiedAt": "2026-12-14",
+        "sources": [
+          "https://openalex.org/W7239751112",
+          "https://ieeexplore.ieee.org/document/11812582/",
+          "https://api.crossref.org/works/10.1109/tase.2026.3756974"
+        ]
+      }
+    },
+    {
+      "catalogueId": 786,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "3D Grasp Transfer: Surface-Aware 6-DoF Grasp Detection With Sparse Window Attention",
+      "type": "6-DoF 抓取检测 / 场景重建",
+      "tier": "直接",
+      "url": "https://ieeexplore.ieee.org/document/11843929/",
+      "doi": "10.1109/lra.2026.3762840",
+      "journalName": "IEEE Robotics and Automation Letters",
+      "venueUrl": "https://doi.org/10.1109/lra.2026.3762840",
+      "linkLabel": "IEEE 论文页",
+      "journalMetadata": {
+        "source": "https://api.crossref.org/works/10.1109/lra.2026.3762840",
+        "checkedAt": "2026-12-17",
+        "recordCreatedAt": "2026-12-14T20:09:01Z",
+        "recordDepositedAt": "2026-12-15T21:08:00Z",
+        "dates": {
+          "published": [
+            [
+              2026
+            ]
+          ],
+          "published-print": [
+            [
+              2026
+            ]
+          ],
+          "issued": [
+            [
+              2026
+            ]
+          ]
+        },
+        "volume": "",
+        "issue": "",
+        "pages": "1-8"
+      },
+      "journalMetadataVerifiedAt": "2026-12-17",
+      "status": "Early Access",
+      "citation": "IEEE Robotics and Automation Letters, 2026, pp. 1-8",
+      "note": "Journal identity and publication metadata verified from IEEE deposits in Crossref. The indexed publisher abstract identifies surface-constrained 6-DoF grasp detection, sparse window attention and coarse-to-fine scene reconstruction as the main contribution. First metadata registration was on 2026-12-14 at 20:09 UTC, after the previous refresh at 13:51 UTC. Registration is not an exact first-online publication date. Scope verified from the abstract; full text not reviewed.",
+      "abstract": "Grasping unknown objects from cluttered scenes is a crucial capability for general-purpose robots. Existing voxel-based grasp detection models heavily rely on local feature aggregation through dense convolutions, which limits their ability to capture long-range dependencies. Moreover, they overlook the local constraints imposed by sparse surface voxels. To constrain grasp points and model long-range dependencies in cluttered scenes, we propose 3D Grasp Transfer, a sparse grasp network with the sparse window attention mechanism. Specifically, we first extract the Truncated Signed Distance Function (TSDF) representation of the scene at three different scales using dense convolutional networks. Next, we employ 3D transformer blocks to aggregate features over non-empty voxels while constraining grasp points to object surfaces. Finally, we progressively reconstruct the complete scene in a coarse-to-fine manner and predict reliable grasp candidates. Simulation results demonstrate that our method outperforms the strongest baselines by at least 6.5 percentage points in terms of grasp success rates and declutter rates. In real-world experiments, the improvement exceeds 16 points, further validating the effectiveness of the proposed method.",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7251696351",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "abstractVerifiedAt": "2026-12-17",
+      "verificationLevel": "abstract",
+      "authors": [
+        "Hang Yu",
+        "Zhenjie Zhao",
+        "Haochong Chen",
+        "Xuebo Zhang"
+      ],
+      "resources": {
+        "code": [],
+        "engines": [],
+        "datasets": [],
+        "codeNote": "未找到已核实的公开仓库",
+        "engineNote": "未核实（已查来源未确认）",
+        "datasetNote": "未核实（已查来源未确认）",
+        "verifiedAt": "2026-12-17",
+        "sources": [
+          "https://openalex.org/W7251696351",
+          "https://api.openalex.org/works/W7251696351",
+          "https://ieeexplore.ieee.org/document/11843929/",
+          "https://api.crossref.org/works/10.1109/lra.2026.3762840"
+        ]
+      }
+    }
+  ],
+  "appendedUpdates": [
+    {
+      "batchId": "journal-update-2026-12-14",
+      "asOf": "2026-12-14",
+      "sourceAudit": "journal-update-2026-12-14.json",
+      "fromDate": "2026-11-12",
+      "throughDate": "2026-12-14",
+      "catalogueIds": [
+        780,
+        781,
+        782,
+        783,
+        784,
+        785
+      ],
+      "byVenue": {
+        "RA-L": 4,
+        "T-ASE": 2
+      },
+      "summary": "RA-L / T-ASE / T-RO 期刊更新：新增以机器人抓取为主要问题的论文，追加在原清单与回收站记录之后。"
+    },
+    {
+      "batchId": "ral-update-2026-12-17",
+      "asOf": "2026-12-17",
+      "sourceAudit": "ral-update-2026-12-17.json",
+      "fromDate": "2026-12-14",
+      "throughDate": "2026-12-17",
+      "catalogueIds": [
+        786
+      ],
+      "byVenue": {
+        "RA-L": 1
+      },
+      "summary": "RA-L 期刊更新：新增 1 篇以机器人抓取为主要问题的论文。"
+    }
+  ],
+  "nextCatalogueId": 787,
+  "collectionCoverage": {
+    "asOf": "2026-12-17",
+    "total": 717,
+    "visible": 530,
+    "deleted": 187,
+    "direct": 526,
+    "related": 4
+  },
+  "ralRefreshCoverage": {
+    "fromDate": "2026-12-14",
+    "throughDate": "2026-12-17",
+    "checkedAt": "2026-12-17",
+    "recordsRetrieved": 441,
+    "candidates": 89,
+    "decisions": {
+      "previously_screened": 61,
+      "included": 1,
+      "excluded": 15,
+      "already_represented": 12
+    },
+    "added": 1,
+    "byVenue": {
+      "RA-L": 1
+    },
+    "firstCatalogueId": 786,
+    "lastCatalogueId": 786,
+    "nextCatalogueId": 787,
+    "reverified": 12,
+    "issueAssignmentsRecorded": [
+      780,
+      783,
+      781,
+      782
+    ],
+    "screeningEntriesAdded": 15,
+    "collection": {
+      "asOf": "2026-12-17",
+      "total": 717,
+      "visible": 530,
+      "deleted": 187,
+      "direct": 526,
+      "related": 4
+    }
   }
 };

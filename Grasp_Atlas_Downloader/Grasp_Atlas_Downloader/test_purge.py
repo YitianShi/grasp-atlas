@@ -63,6 +63,28 @@ class PurgeTests(unittest.TestCase):
     def snapshot(self):
         return {p.relative_to(self.root).as_posix():p.read_bytes() for p in self.root.rglob('*') if p.is_file()}
 
+    def test_removes_appended_update_record(self):
+        appended = dict(catalogueId=803, title='Appended Journal Widget Grasping Study', conference='RA-L', year=2026,
+                        tier='直接', abstract='APPENDED ABSTRACT', url='https://example.org/paper803')
+        self.data['appendedRows'] = [appended]
+        self.data['appendedUpdates'] = [dict(batchId='journal', catalogueIds=[803])]
+        self.put_json(self.down/'catalogue.json', self.data)
+        self.state.append(dict(id=803, title=appended['title'], year=2026, venue='RA-L', status='pending',
+                               candidates=[], attempts=[]))
+        self.put_json(self.out/'download_state.json', self.state)
+        result = purge.purge_paper(self.root, 803)
+        self.assertTrue(result['deleted'])
+        remaining = json.loads((self.down/'catalogue.json').read_text(encoding='utf-8'))
+        self.assertEqual(remaining['appendedRows'], [])
+        self.assertEqual(remaining['appendedUpdates'][0]['catalogueIds'], [])
+        self.assertEqual(remaining['rows'], [self.keep])
+        self.assertEqual(remaining['reviewBin']['rows'], [self.target])
+        self.assertEqual(remaining['nextCatalogueId'], 804)
+        self.assertEqual(remaining['collectionCoverage']['total'], 2)
+        self.assertEqual([r['id'] for r in json.loads((self.out/'download_state.json').read_text())], [802, 801])
+        for name, body in self.snapshot().items():
+            self.assertNotIn(appended['title'].encode(), body, name)
+
     def test_removes_metadata_pdfs_candidates_caches_and_history_preserving_other_paper(self):
         result = purge.purge_paper(self.root,801)
         self.assertTrue(result['deleted'])

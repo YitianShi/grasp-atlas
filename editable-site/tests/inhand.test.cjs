@@ -23,7 +23,7 @@ const original=[...H.beforePrimary(D.rows,primary).filter(p=>p.catalogueId<=710)
 assert.equal(original.length,710);
 const identities=original.map(p=>[p.catalogueId,p.conference,p.year,p.title]);
 assert.equal(crypto.createHash('sha256').update(JSON.stringify(identities)).digest('hex'),audit.baselineIdentitySHA256);
-assert.equal(library.total,710);
+assert.equal(library.total,710+D.appendedRows.length);
 const state=local.readOptional('GraspAtlas_Library/download_state.json');
 local.assertStateMatches(assert,state,rows);
 assert.equal(library.counts.downloaded,state?state.filter(p=>p.status==='downloaded').length:0);

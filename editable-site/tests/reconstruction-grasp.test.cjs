@@ -35,14 +35,14 @@ const scope=page.match(/<div class="scope-intro">[\s\S]*?<\/div>/)[0].replace(/<
 assert.ok(scope.includes('159 篇'));assert.ok(!/[\u3400-\u9fff]/.test(I.translateText(scope)));
 assert.equal(counts.total,574);assert.equal(counts.direct,563);assert.equal(counts.related,11);
 assert.deepEqual(counts.conferences,audit.summary.byVenue);
-assert.deepEqual(counts.years,audit.summary.byYear);
+const {2027:year2027,...auditedYears}=counts.years;assert.equal(year2027,0);assert.deepEqual(auditedYears,audit.summary.byYear);
 assert.deepEqual(cat.journalRefreshCoverage.scopeRevision.activeCatalogueIds,[714,717,720,722]);
 assert.equal(cat.fullRecheckCoverage.scopeRevision.activeFromOriginal50,13);assert.equal(cat.fullRecheckCoverage.scopeRevision.removedFromOriginal50,37);
 assert.equal(cat.scopeExclusionCoverage.removed,205);assert.equal(H.currentPrimaryExclusions(primary).length,173);
 const state=local.readOptional('GraspAtlas_Library/download_state.json'),archive=local.readOptional('GraspAtlas_Library/excluded_records.json')?.records;
 local.assertStateMatches(assert,state,cat.rows);
 if(state&&archive){
- assert.equal(new Set([...state,...archive].map(p=>p.id)).size,779);
+ assert.equal(new Set([...state,...archive].map(p=>p.id)).size,779+cat.appendedRows.length);
  for(const id of expected){assert.ok(state.some(p=>p.id===id));assert.ok(!archive.some(p=>p.id===id));}
 }
 console.log('PASS: historical reconstruction restorations, unchanged metadata/IDs and preserved exclusions');

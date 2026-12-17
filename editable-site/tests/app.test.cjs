@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict');const fs=require('node:fs');const vm=require('node:vm');const C=require('../dist/core.js');const M=require('../dist/collection.js');
-const dataContext={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/../dist/data.js','utf8'),dataContext);const currentData=dataContext.window.GRASP_DATA,reviewData={...currentData};delete reviewData.deletionBatches;const D={...reviewData};delete D.reviewBin;
+const dataContext={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/../dist/data.js','utf8'),dataContext);const currentData=dataContext.window.GRASP_DATA,appended=currentData.appendedRows.length,reviewData={...currentData};delete reviewData.deletionBatches;delete reviewData.appendedRows;const D={...reviewData};delete D.reviewBin;
 const I=require('../dist/i18n.js');
 function abstractOnlyTerm(p){const other=JSON.stringify({...p,abstract:'',abstractCitation:'',abstractAuthors:[]}).toLowerCase();return (p.abstract.match(/[a-zA-Z]{9,}/g)||[]).find(w=>!other.includes(w.toLowerCase()));}
 function boot(saved=new Map(),hash='#papers',data=D,options={}){
@@ -43,7 +43,7 @@ function boot(saved=new Map(),hash='#papers',data=D,options={}){
  const restoredAbstract=boot();assert.equal(restoredAbstract.tools.filter_grasp_papers.execute({query:'State-Space Time Surfaces',conferences:['ICRA']}).total,1);
  for(const query of ['You Only Scan Once','SceneComplete','NeuGrasp'])assert.equal(restoredAbstract.tools.filter_grasp_papers.execute({query}).total,1);
  const early=boot();assert.match(early.nodes.get('year-options').innerHTML,/2020/);assert.match(early.nodes.get('year-options').innerHTML,/2021/);
- assert.equal((early.nodes.get('year-chart').innerHTML.match(/data-chart-year=/g)||[]).length,7);assert.match(early.nodes.get('heatmap').innerHTML,/<th scope="col">2020<\/th>/);
+ assert.equal((early.nodes.get('year-chart').innerHTML.match(/data-chart-year=/g)||[]).length,8);assert.match(early.nodes.get('year-options').innerHTML,/data-year="2027"/);assert.match(early.nodes.get('heatmap').innerHTML,/<th scope="col">2027<\/th>/);assert.match(early.nodes.get('year-chart').innerHTML,/data-chart-year="2027" disabled/);assert.equal(early.tools.filter_grasp_papers.execute({years:[2027]}).total,0);assert.match(early.nodes.get('heatmap').innerHTML,/<th scope="col">2020<\/th>/);
  assert.equal(early.tools.filter_grasp_papers.execute({years:[2020]}).total,56);assert.equal(early.tools.read_grasp_statistics.execute({}).years[2021],0);
  assert.equal(early.tools.filter_grasp_papers.execute({years:[2021]}).total,54);
  const older=early.tools.filter_grasp_papers.execute({years:[2020],query:'GraspNet-1Billion',conferences:['CVPR']});assert.equal(older.total,1);const oldId=older.papers[0].id;
@@ -87,18 +87,18 @@ function boot(saved=new Map(),hash='#papers',data=D,options={}){
  const migrated=boot(legacy,'#bin',reviewData);assert.equal(migrated.nodes.get('removed-count').textContent,160);assert.match(migrated.nodes.get('removed-list').innerHTML,/HOGraspFlow/);
  migrated.click('restore','paper-339');const migratedAgain=boot(legacy,'#papers',reviewData);assert.equal(migratedAgain.nodes.get('removed-count').textContent,159);assert.ok(migratedAgain.tools.filter_grasp_papers.execute({query:reviewTitle}).papers.some(p=>p.id==='paper-339'));
  const soft=boot(new Map(),'#bin',currentData);
- assert.equal(soft.nodes.get('result-count').textContent,523);assert.equal(soft.nodes.get('removed-count').textContent,187);
+ assert.equal(soft.nodes.get('result-count').textContent,523+appended);assert.equal(soft.nodes.get('removed-count').textContent,187);
  for(const id of currentData.deletionBatches[0].catalogueIds)assert.ok(soft.nodes.get('removed-list').innerHTML.includes(`data-restore="paper-${String(id).padStart(3,'0')}"`));
  await soft.nodes.get('library-download').listeners.click();
- const softIds=JSON.parse(soft.requests[0].options.body).ids;assert.equal(softIds.length,523);assert.ok(softIds.every(id=>!M.defaultDeletedIds(currentData).has(id)));
+ const softIds=JSON.parse(soft.requests[0].options.body).ids;assert.equal(softIds.length,523+appended);assert.ok(softIds.every(id=>!M.defaultDeletedIds(currentData).has(id)));
  assert.equal(soft.tools.filter_grasp_papers.execute({query:'DefGraspNets'}).total,0);
  assert.equal(soft.tools.filter_grasp_papers.execute({query:'Dual-Modal Soft Gripper'}).total,0);
  assert.equal(soft.tools.filter_grasp_papers.execute({query:'SpringGrasp'}).total,1);
  soft.click('restore','paper-159');const softReboot=boot(soft.saved,'#papers',currentData);
- assert.equal(softReboot.nodes.get('result-count').textContent,524);assert.equal(softReboot.nodes.get('removed-count').textContent,186);
+ assert.equal(softReboot.nodes.get('result-count').textContent,524+appended);assert.equal(softReboot.nodes.get('removed-count').textContent,186);
  await softReboot.nodes.get('library-download').listeners.click();assert.ok(JSON.parse(softReboot.requests[0].options.body).ids.includes(159));
  const migrationData=boot(new Map(),'#bin',reviewData);migrationData.click('restore','paper-221');migrationData.click('restore','paper-339');migrationData.click('delete','paper-001');
- const withNewRule=boot(migrationData.saved,'#papers',currentData);assert.equal(withNewRule.nodes.get('result-count').textContent,523);
+ const withNewRule=boot(migrationData.saved,'#papers',currentData);assert.equal(withNewRule.nodes.get('result-count').textContent,523+appended);
  assert.equal(withNewRule.tools.filter_grasp_papers.execute({query:'You Only Scan Once'}).total,1);
  assert.ok(withNewRule.tools.filter_grasp_papers.execute({query:'Learning With Few Examples'}).papers.every(p=>p.id!=='paper-339'));
  assert.ok(withNewRule.tools.filter_grasp_papers.execute({query:'DexFuncGrasp'}).papers.every(p=>p.id!=='paper-001'));
@@ -111,11 +111,21 @@ function boot(saved=new Map(),hash='#papers',data=D,options={}){
  assert.equal(purgeApp.requests[0].url,'/api/purge');assert.deepEqual(JSON.parse(purgeApp.requests[0].options.body),{id:339,confirm:true});
  assert.equal(purgeApp.nodes.get('removed-count').textContent,186);assert.ok(!purgeApp.nodes.get('removed-list').innerHTML.includes('data-restore="paper-339"'));
  assert.ok(!purgeData.reviewBin.rows.some(r=>r.catalogueId===339));assert.ok(!JSON.parse(purgeApp.saved.get(M.storageKey)).keys.some(k=>k.includes('learning with few examples')));
- purgeApp.nodes.get('restore-all').listeners.click();assert.equal(purgeApp.tools.filter_grasp_papers.execute({query:''}).total,709);
+ purgeApp.nodes.get('restore-all').listeners.click();assert.equal(purgeApp.tools.filter_grasp_papers.execute({query:''}).total,709+appended);
  assert.ok(!purgeApp.nodes.get('paper-list').innerHTML.includes('id="paper-339"'));
- const postPurge=boot(purgeApp.saved,'#papers',purgeData);assert.equal(postPurge.nodes.get('result-count').textContent,709);
+ const postPurge=boot(purgeApp.saved,'#papers',purgeData);assert.equal(postPurge.nodes.get('result-count').textContent,709+appended);
  const failedPurge=boot(new Map(),'#bin',JSON.parse(JSON.stringify(currentData)),{protocol:'http:',fetch:async()=>({ok:false,json:async()=>({error:'busy'})})});
  failedPurge.click('purge','paper-339');await failedPurge.nodes.get('purge-confirm').listeners.click();assert.equal(failedPurge.nodes.get('removed-count').textContent,187);assert.equal(failedPurge.nodes.get('purge-error').hidden,false);assert.match(failedPurge.nodes.get('purge-error').textContent,/下载任务/);
  const offlinePurge=boot(new Map(),'#bin',JSON.parse(JSON.stringify(currentData)),{protocol:'file:'});offlinePurge.click('purge','paper-339');assert.equal(offlinePurge.nodes.get('purge-confirm').disabled,true);await offlinePurge.nodes.get('purge-confirm').listeners.click();assert.equal(offlinePurge.requests.length,0);
+ // Appended journal updates are visible by default, deletable, and permanently removable like other records.
+ const appendedData=JSON.parse(JSON.stringify(currentData));
+ const appendedApp=boot(new Map(),'#papers',appendedData,{protocol:'http:',fetch:async()=>({ok:true,json:async()=>({deleted:true})})});
+ assert.equal(appendedApp.nodes.get('result-count').textContent,523+appended);
+ assert.deepEqual(appendedApp.tools.filter_grasp_papers.execute({query:'KGTR',conferences:['T-ASE'],years:[2026]}).papers.map(p=>p.id),['paper-784']);
+ appendedApp.click('delete','paper-784');assert.equal(appendedApp.nodes.get('removed-count').textContent,188);
+ appendedApp.click('purge','paper-784');await appendedApp.nodes.get('purge-confirm').listeners.click();
+ assert.deepEqual(JSON.parse(appendedApp.requests.at(-1).options.body),{id:784,confirm:true});
+ assert.ok(!appendedData.appendedRows.some(r=>r.catalogueId===784));assert.ok(appendedData.appendedUpdates.every(u=>!u.catalogueIds.includes(784)));
+ assert.equal(appendedApp.nodes.get('removed-count').textContent,187);assert.equal(appendedApp.tools.filter_grasp_papers.execute({query:'KGTR'}).total,0);
  console.log('PASS: application filters/CSV, independent exclusion batches, permanent-delete confirmation/cancellation/failure, offline guidance and non-restorable removal');
 })().catch(e=>{console.error(e);process.exitCode=1;});

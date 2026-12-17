@@ -24,7 +24,7 @@ assert.deepEqual(audit.tierChanges.map(p=>p.catalogueId),[146,244,377,483,526,67
 for(const id of [6,37,55,69,85,146,204,244,377,389,483,526,658,665,669,673])assert.ok(ids.has(id));
 for(const id of [11,39,138,217,456,524,535,543,635,697,700,711,715,725,728,735,737,747,758,767,777,778,779])assert.ok(!ids.has(id));
 const allDownload=state&&archived?new Map([...state,...archived].map(p=>[p.id,p])):null;
-if(allDownload)assert.equal(allDownload.size,779);
+if(allDownload)assert.equal(allDownload.size,779+cat.appendedRows.length);
 if(archived)assert.equal(archived.length,69);
 for(const p of audit.rows){
  assert.equal(p.exclusionCategory,'not_primary_grasp');assert.ok(p.exclusionReason.length>30);
@@ -36,6 +36,6 @@ for(const p of audit.rows){
 }
 const removedKeys=H.currentPrimaryExclusions(audit).map(M.paperKey);const collection=M.create(C.enrich(cat.rows),{getItem:()=>JSON.stringify({version:1,keys:removedKeys}),setItem(){}});
 assert.equal(collection.deleted().length,0);collection.restoreAll();assert.equal(collection.visible().length,574);
-assert.equal(ctx.window.GRASP_LIBRARY.total,710);assert.equal(ctx.window.GRASP_LIBRARY.counts.downloaded,state?state.filter(p=>p.status==='downloaded').length:0);
+assert.equal(ctx.window.GRASP_LIBRARY.total,710+cat.appendedRows.length);assert.equal(ctx.window.GRASP_LIBRARY.counts.downloaded,state?state.filter(p=>p.status==='downloaded').length:0);
 assert.equal(C.counts(C.enrich(cat.rows)).conferences.ICML,1);
 console.log('PASS: historical grasp-primary audit, reconstruction exception and recoverable review records');

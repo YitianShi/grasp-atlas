@@ -69,8 +69,12 @@ def has_arxiv(r):
     return any(c['kind'] == 'arxiv' for c in r['candidates'])
 
 def catalogue_rows(catalogue):
-    """Curated entries followed by recoverable review-bin entries, with stable IDs."""
-    return catalogue['rows'] + catalogue.get('reviewBin', {}).get('rows', [])
+    """Curated entries, recoverable review-bin entries, then later appended updates, with stable IDs.
+
+    Updates are appended last so existing download-state rows keep their order (see reconcile_catalogue).
+    """
+    return (catalogue['rows'] + catalogue.get('reviewBin', {}).get('rows', [])
+            + catalogue.get('appendedRows', []))
 
 
 def default_deleted_ids(catalogue):

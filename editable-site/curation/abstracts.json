@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-11-12",
+  "asOf": "2026-12-17",
   "coverage": {
-    "total": 547,
-    "available": 488,
-    "abstracts": 467,
+    "total": 554,
+    "available": 495,
+    "abstracts": 474,
     "summaries": 21,
     "missing": 59,
     "providers": {
-      "OpenAlex": 266,
-      "arXiv": 187,
+      "OpenAlex": 271,
+      "arXiv": 189,
       "NeurIPS": 1,
       "CVF": 4,
       "Springer": 1,
@@ -19,8 +19,8 @@
       "Primary-source review": 9
     },
     "kinds": {
-      "indexed": 266,
-      "preprint": 187,
+      "indexed": 271,
+      "preprint": 189,
       "summary": 21,
       "published": 14
     }
@@ -37,7 +37,9 @@
     "CoRL 2026 was refreshed on 2026-11-06; the other venue snapshot remains 2026-10-05. Author-project summaries are original paraphrases, and unavailable primary abstracts remain empty.",
     "2026-11-06: 13 in-hand manipulation records retired; their metadata and source evidence remain in inhand-exclusions.json.",
     "2026-11-12: seven whole-body and twelve garment/cloth-grasping records retired; source metadata is preserved in whole-body-garment-exclusions.json.",
-    "2026-11-12 journal refresh: preprint abstracts are versioned, publisher/institution summaries are original paraphrases, and two title-only records have empty abstracts."
+    "2026-11-12 journal refresh: preprint abstracts are versioned, publisher/institution summaries are original paraphrases, and two title-only records have empty abstracts.",
+    "2026-12-14 journal refresh: six appended records; two versioned arXiv preprint abstracts and four OpenAlex-indexed publisher abstracts (whitespace artifacts from the inverted index restored, wording unchanged).",
+    "2026-12-17 RA-L refresh: one appended 6-DoF grasp-detection record, with its OpenAlex-indexed publisher abstract; no full-text review."
   ],
   "rows": [
     {
@@ -8490,6 +8492,118 @@
       "match": 1.0,
       "matchEvidence": "Individually reviewed primary grasp evidence; original summary",
       "retrievedAt": "2026-11-12"
+    },
+    {
+      "catalogueId": 780,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "DexGS: Learning Dynamic Dexterous Grasping Via Large-Scale Reverse Trajectory Pre-Training",
+      "doi": "10.1109/lra.2026.3761662",
+      "abstractStatus": "available",
+      "abstractSource": "https://arxiv.org/abs/2612.18062v1",
+      "abstractKind": "preprint",
+      "abstractProvider": "arXiv",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "DexGS: Learning Dynamic Dexterous Grasping Via Large-Scale Reverse Trajectory Pre-Training",
+      "match": 1.0,
+      "matchEvidence": "publisher DOI/title plus author preprint with identical title and author list",
+      "retrievedAt": "2026-12-14"
+    },
+    {
+      "catalogueId": 781,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "GraspGraphNet: Graph-Structured Multi-Embodiment Dexterous Grasp Generation",
+      "doi": "10.1109/lra.2026.3761266",
+      "abstractStatus": "available",
+      "abstractSource": "https://arxiv.org/abs/2607.11031v1",
+      "abstractKind": "preprint",
+      "abstractProvider": "arXiv",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "GraspGraphNet: Graph-Structured Multi-Embodiment Dexterous Grasp Generation",
+      "match": 1.0,
+      "matchEvidence": "publisher DOI/title plus author preprint with identical title and author list",
+      "retrievedAt": "2026-12-14"
+    },
+    {
+      "catalogueId": 782,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "MANGO-Grasp: Mahalanobis Fields Over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping",
+      "doi": "10.1109/lra.2026.3761214",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7172406880",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "MANGO-Grasp: Mahalanobis Fields Over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping",
+      "match": 1.0,
+      "matchEvidence": "DOI + title",
+      "retrievedAt": "2026-12-14"
+    },
+    {
+      "catalogueId": 783,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "Few-Shot Adaptive Grasping of Multiple Irregular Objects via Meta-Learning Action Correction",
+      "doi": "10.1109/lra.2026.3761671",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7249752424",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "Few-Shot Adaptive Grasping of Multiple Irregular Objects via Meta-Learning Action Correction",
+      "match": 1.0,
+      "matchEvidence": "DOI + title",
+      "retrievedAt": "2026-12-14"
+    },
+    {
+      "catalogueId": 784,
+      "conference": "T-ASE",
+      "year": 2026,
+      "title": "KGTR: A Keypoint Grasp Transformer with Plane-Aware Differentiable PnP for Parallel-Jaw Robotic Grasp Detection",
+      "doi": "10.1109/tase.2026.3760791",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7247596021",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "KGTR: A Keypoint Grasp Transformer with Plane-Aware Differentiable PnP for Parallel-Jaw Robotic Grasp Detection",
+      "match": 1.0,
+      "matchEvidence": "DOI + title",
+      "retrievedAt": "2026-12-14"
+    },
+    {
+      "catalogueId": 785,
+      "conference": "T-ASE",
+      "year": 2026,
+      "title": "Dynamic Human-to-Robot Handovers for Five-finger Robotic Hands",
+      "doi": "10.1109/tase.2026.3756974",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7239751112",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "Dynamic Human-to-Robot Handovers for Five-finger Robotic Hands",
+      "match": 1.0,
+      "matchEvidence": "DOI + title",
+      "retrievedAt": "2026-12-14"
+    },
+    {
+      "catalogueId": 786,
+      "conference": "RA-L",
+      "year": 2026,
+      "title": "3D Grasp Transfer: Surface-Aware 6-DoF Grasp Detection With Sparse Window Attention",
+      "doi": "10.1109/lra.2026.3762840",
+      "abstractStatus": "available",
+      "abstractSource": "https://openalex.org/W7251696351",
+      "abstractKind": "indexed",
+      "abstractProvider": "OpenAlex",
+      "abstractLicense": "CC0-1.0",
+      "sourceTitle": "3D Grasp Transfer: Surface-Aware 6-DoF Grasp Detection With Sparse Window Attention",
+      "match": 1.0,
+      "matchEvidence": "DOI + title",
+      "retrievedAt": "2026-12-17"
     }
   ]
 }

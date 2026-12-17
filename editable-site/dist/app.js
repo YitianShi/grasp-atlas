@@ -113,6 +113,8 @@
    const result=await response.json();if(!response.ok||result.deleted!==true)throw Error(result.error||'purge_failed');
    const key=M.paperKey(p);collection.purge(key);
    D.rows=D.rows.filter(r=>r.catalogueId!==p.catalogueId);
+   if(D.appendedRows)D.appendedRows=D.appendedRows.filter(r=>r.catalogueId!==p.catalogueId);
+   for(const update of D.appendedUpdates||[])update.catalogueIds=update.catalogueIds.filter(id=>id!==p.catalogueId);
    if(D.reviewBin){D.reviewBin.rows=D.reviewBin.rows.filter(r=>r.catalogueId!==p.catalogueId);D.reviewBin.catalogueIds=D.reviewBin.catalogueIds.filter(id=>id!==p.catalogueId);}
    for(const batch of D.deletionBatches||[])batch.catalogueIds=batch.catalogueIds.filter(id=>id!==p.catalogueId);
    D.screening=D.screening.filter(r=>String(r[3]).toLowerCase()!==p.title.toLowerCase());

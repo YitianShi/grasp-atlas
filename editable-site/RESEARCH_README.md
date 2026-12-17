@@ -1,10 +1,19 @@
 # Grasp Atlas
 
-2026-11-12 最新状态：默认清单 523 篇（直接相关 519、扩展相关 4）、回收站 187 篇，可管理合计 710 篇。本机默认清单有 365 篇已核验本地全文，回收站中有 147 篇。
+2026-12-17 RA-L 更新：默认清单 530 篇（直接相关 526、扩展相关 4），回收站 187 篇，可管理合计 717 篇。
+本轮核对 Crossref 中 12 月 14–17 日首次登记、更新的 RA-L 记录及 12 月以后的卷期，去重 441 条，审查 89 条候选，新增 1 篇 3D Grasp Transfer（编号 786），排除 15 条、沿用此前判定 61 条、复核已收录 12 条。该论文 12 月 14 日 20:09 UTC 登记，晚于上一轮 13:51 UTC 抓取，重叠窗口补获。
+新增记录包含 OpenAlex 索引的出版商摘要；未审阅全文，代码、仿真与数据集尚未核实。原有记录顺序、永久编号及回收站批次不变；4 篇此前新增 RA-L 论文获分配 2027 年 1 月卷期，最新元数据仅记入审计。T-ASE、T-RO 仍截至 12 月 14 日。逐篇来源和判定见 editable-site/curation/ral-update-2026-12-17.json。下一永久编号为 787。
+
+2026-12-14 状态：默认清单 529 篇（直接相关 525、扩展相关 4）、回收站 187 篇，可管理合计 716 篇。本机默认清单有 368 篇已核验本地全文，回收站中有 147 篇。
+本轮期刊更新核对 RA-L、T-ASE、T-RO：Crossref 中 2026-11-12 至 2026-12-14 首次登记或 2026 年 12 月及以后卷期的 634 条记录，标题初筛与已知记录共 116 条候选。按 `primary-grasp-scope-2026-11-12.json` 的抓取主线口径新增 6 篇（RA-L 4、T-ASE 2；编号 780–785，下一编号 786），排除 76 篇，此前已判定 25 篇，已收录 9 篇。上一轮待核对的 17 条期刊候选及 3 条全量复核未决候选本轮均依据标题或出版商摘要判为排除，筛选页同步更新。
+新增摘要：2 篇 arXiv 作者预印本摘要、4 篇 OpenAlex 索引的出版商摘要（仅恢复倒排索引丢失的空格）。Few-Shot Adaptive Grasping 的摘要说明应用场景为水下，标题不含 underwater，按“标题关键词规则不扩展到摘要”保留为边界案例，可在回收站自行删除。本轮未审阅全文。
+新记录存放于 `appendedRows`，追加在 `rows` 与 `reviewBin.rows` 之后；前端、下载器和永久删除均按此顺序读取，已有下载状态顺序、编号与 PDF 映射不变。已收录记录中 6 篇获得新卷期（其中 5 篇卷期年份为 2027），仅记录在审计文件中，目录条目保持审计快照不变。逐篇来源、日期和判定见 `curation/journal-update-2026-12-14.json`。
+
+2026-11-12 状态：默认清单 523 篇（直接相关 519、扩展相关 4）、回收站 187 篇，可管理合计 710 篇。本机默认清单有 365 篇已核验本地全文，回收站中有 147 篇。
 本轮按用户明确要求，排除软体夹爪/软手/软体机器人抓取，以及软物体/可变形物体抓取，包括线缆、绳索、软食品、织物和柔性片材。共匹配40篇，新移入28篇、此前已删除12篇。独立删除批次只应用一次，保留其他论文的恢复/删除选择；之后仍可恢复本轮论文。
 本轮名单、证据等级及保留的边界案例见 `curation/soft-grasping-exclusions-2026-11-12.json`。本机完整报告为根目录 `SOFT_GRASPING_EXCLUSIONS_REPORT_2026-11-12.txt`，报告和下载内容继续由 Git 忽略。
 
-原159篇名单与批次保持不变：`curation/original-159-review-bin-2026-11-12.json`。此前重建方向恢复及主线审查保留为历史快照。历史 `catalogueId` 不得复用，下一编号仍至少为780。
+原159篇名单与批次保持不变：`curation/original-159-review-bin-2026-11-12.json`。此前重建方向恢复及主线审查保留为历史快照。历史 `catalogueId` 不得复用，下一编号至少为787（见 `nextCatalogueId`）。
 
 `rows` 保留574篇目录快照，`reviewBin.rows` 补充136篇，顺序和内容不变；全部710条记录继续对应原下载状态。`reviewBin.catalogueIds` 与新增 `deletionBatches[].catalogueIds` 的并集指定默认删除集合。前端按各自 `batchId` 一次性合并到个人删除记录；不能改动原批次ID来重复应用全部159篇。网页下载使用浏览器当前可见编号；命令行默认跳过并集187篇，显式 `--ids` 可选中已恢复论文。
 
@@ -31,7 +40,7 @@
 
 2026-11-06 范围调整：排除手内操作（in-hand manipulation）研究，包括实际包含手内重定向、物体相对夹爪运动、转笔或关节物体手内操作实验的论文。已从当前清单移除 13 篇，现为 697 篇（608 篇直接相关、89 篇扩展相关），CoRL 2026 为 20 篇，本地全文为 509 篇。判定依据与边界案例保存在 `curation/inhand-exclusions.json`；历史下载状态保存在根目录论文库的 `excluded_records.json`。历史 PDF 保留在原路径，不再显示为活动条目。
 
-`catalogueId` 是不可重排或复用的永久编号，前端论文 ID、全文索引和下载来源均按它匹配。新增论文必须使用新的唯一编号（下一编号至少为 780），不能用数组下标填补已排除条目的编号。其余论文的原编号、PDF 映射与个人删除键均保留。更新后运行 `python editable-site/build_offline.py` 重建离线页，并运行全部前端与下载器测试。
+`catalogueId` 是不可重排或复用的永久编号，前端论文 ID、全文索引和下载来源均按它匹配。新增论文必须使用新的唯一编号（下一编号至少为 787，见 `nextCatalogueId`），并追加到 `appendedRows` 末尾，不能用数组下标填补已排除条目的编号。其余论文的原编号、PDF 映射与个人删除键均保留。更新后运行 `python editable-site/build_offline.py` 重建离线页，并运行全部前端与下载器测试。
 
 以下为此前 CoRL 导入和制作历史，数量以本段最新范围为准。
 
@@ -53,6 +62,8 @@ node editable-site/tests/inhand.test.cjs
 node editable-site/tests/journal-scope-update.test.cjs
 node editable-site/tests/full-recheck.test.cjs
 node editable-site/tests/primary-grasp-scope.test.cjs
+node editable-site/tests/journal-update-2026-12-14.test.cjs
+node editable-site/tests/ral-update-2026-12-17.test.cjs
 # Windows，从下载器目录执行：
 .grasp_python/Scripts/python.exe -m unittest test_downloads.py
 ```

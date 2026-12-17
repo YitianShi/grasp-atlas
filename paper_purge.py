@@ -28,6 +28,12 @@ def normalized(value):
     return re.sub(r'[^\w]+', '', str(value).casefold())
 
 
+def managed_rows(catalogue):
+    """Same order as the downloader: curated rows, review bin, then appended updates."""
+    return (catalogue['rows'] + catalogue.get('reviewBin', {}).get('rows', [])
+            + catalogue.get('appendedRows', []))
+
+
 def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
 
@@ -83,7 +89,7 @@ def purge_paper(root, paper_id):
     out = inside(root / 'GraspAtlas_Library', root)
     catalogue_path = inside(root / 'Grasp_Atlas_Downloader/Grasp_Atlas_Downloader/catalogue.json', root)
     catalogue = json.loads(catalogue_path.read_text(encoding='utf-8'))
-    rows = catalogue['rows'] + catalogue.get('reviewBin', {}).get('rows', [])
+    rows = managed_rows(catalogue)
     target = next((r for r in rows if r['catalogueId'] == paper_id), None)
     if target is None:
         raise PurgeError('not_found')
@@ -252,7 +258,7 @@ def purge_paper(root, paper_id):
     # Stable IDs are never reused, even if the highest numbered paper is purged.
     catalogue = json.loads(writes.get(catalogue_path, json_bytes(catalogue)))
     catalogue['nextCatalogueId'] = max(catalogue.get('nextCatalogueId', 780), max(r['catalogueId'] for r in rows)+1)
-    current = catalogue['rows'] + catalogue.get('reviewBin', {}).get('rows', [])
+    current = managed_rows(catalogue)
     batches = [catalogue.get('reviewBin', {})] + catalogue.get('deletionBatches', [])
     default_deleted = {i for b in batches for i in b.get('catalogueIds', [])}
     visible = [r for r in current if r['catalogueId'] not in default_deleted]

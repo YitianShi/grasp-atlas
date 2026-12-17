@@ -1,7 +1,7 @@
 (function(root){
  'use strict';
  if(!root.GRASP_LIBRARY){
-  const total=(root.GRASP_DATA?.rows?.length||0)+(root.GRASP_DATA?.reviewBin?.rows?.length||0);
+  const total=(root.GRASP_DATA?.rows?.length||0)+(root.GRASP_DATA?.reviewBin?.rows?.length||0)+(root.GRASP_DATA?.appendedRows?.length||0);
   root.GRASP_LIBRARY={total,counts:{downloaded:0,pending:total,unavailable:0,needs_review:0,missing_file:0},rows:{}};
  }
  function entry(p){

@@ -57,7 +57,7 @@ const verdictCounts=journal.decisions.reduce((a,p)=>(a[p.decision]=(a[p.decision
 assert.deepEqual(verdictCounts,{already_represented:4,excluded:50,included:19,pending:46});
 const state=local.readOptional('GraspAtlas_Library/download_state.json');
 local.assertStateMatches(assert,state,rows);
-assert.equal(L.total,710);assert.equal(L.counts.downloaded,state?state.filter(p=>p.status==='downloaded').length:0);
+assert.equal(L.total,710+D.appendedRows.length);assert.equal(L.counts.downloaded,state?state.filter(p=>p.status==='downloaded').length:0);
 const archived=local.readOptional('GraspAtlas_Library/excluded_records.json')?.records;
 if(archived)assert.equal(archived.length,69);
 if(state&&archived){

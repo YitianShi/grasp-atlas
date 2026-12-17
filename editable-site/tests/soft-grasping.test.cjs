@@ -6,7 +6,8 @@ const rows=C.enrich(M.catalogueRows(data)),ids=new Set(audit.catalogueIds),oldId
 const batch=data.deletionBatches.find(b=>b.batchId===audit.batchId);
 assert.equal(ids.size,40);assert.deepEqual(batch.catalogueIds,audit.catalogueIds);
 assert.equal([...ids].filter(id=>!oldIds.has(id)).length,28);assert.equal([...ids].filter(id=>oldIds.has(id)).length,12);
-assert.equal(rows.length,710);assert.equal(data.rows.length,574);assert.equal(data.reviewBin.rows.length,136);
+const appended=data.appendedRows.length;
+assert.equal(rows.length,710+appended);assert.equal(data.rows.length,574);assert.equal(data.reviewBin.rows.length,136);
 assert.equal(data.reviewBin.batchId,'original-159-2026-11-12');
 assert.equal(M.defaultDeletedIds(data).size,187);
 for(const r of audit.rows){assert.ok(rows.some(p=>p.catalogueId===r.catalogueId&&p.title===r.title));assert.ok(r.reason&&r.evidenceLevel&&r.sources.length);}
@@ -17,13 +18,13 @@ for(const id of [53,89,112,238,272,298,315,325,378,426,471,556,575,643,697])asse
 const saved=new Map(),storage={getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)},options=M.collectionOptions(data,rows);
 const key=id=>M.paperKey(rows.find(p=>p.catalogueId===id));
 const initial=M.create(rows,storage,options);
-assert.equal(initial.visible().length,523);assert.equal(initial.deleted().length,187);
-const counts=C.counts(initial.visible());assert.deepEqual([counts.total,counts.direct,counts.related],[523,519,4]);
+assert.equal(initial.visible().length,523+appended);assert.equal(initial.deleted().length,187);
+const counts=C.counts(initial.visible());assert.deepEqual([counts.total,counts.direct,counts.related],[523+appended,519+appended,4]);
 assert.equal(JSON.parse(saved.get(M.storageKey)).appliedBatches.length,2);
 // A user can restore a newly excluded soft paper and keep that choice on reload.
 initial.restore(key(159));const restored=M.create(rows,storage,options);
-assert.equal(restored.visible().length,524);assert.ok(restored.visible().some(p=>p.catalogueId===159));
-restored.restoreAll();assert.equal(M.create(rows,storage,options).visible().length,710);
+assert.equal(restored.visible().length,524+appended);assert.ok(restored.visible().some(p=>p.catalogueId===159));
+restored.restoreAll();assert.equal(M.create(rows,storage,options).visible().length,710+appended);
 // A new policy batch must not reapply the original159 batch or erase personal deletions.
 saved.clear();const legacyOptions={batchId:data.reviewBin.batchId,defaultRemovedKeys:rows.filter(p=>oldIds.has(p.catalogueId)).map(M.paperKey)};
 const previous=M.create(rows,storage,legacyOptions);
@@ -32,7 +33,7 @@ const updated=M.create(rows,storage,options);
 assert.ok(updated.visible().some(p=>p.catalogueId===221));
 assert.ok(updated.deleted().some(p=>p.catalogueId===339));
 assert.ok(updated.deleted().some(p=>p.catalogueId===1));
-assert.equal(updated.visible().length,523);
+assert.equal(updated.visible().length,523+appended);
 updated.restore(key(339));assert.ok(M.create(rows,storage,options).visible().some(p=>p.catalogueId===339));
 // Legacy v1 records and unavailable storage both receive the complete current defaults.
 saved.set(M.storageKey,JSON.stringify({version:1,keys:[key(1)]}));assert.equal(M.create(rows,storage,options).deleted().length,188);
