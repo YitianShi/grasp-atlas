@@ -37977,6 +37977,7 @@ window.GRASP_DATA = {
  ['6-DoF 抓取检测 / 场景重建','6-DoF grasp detection / scene reconstruction'],
  ["离线版 · 数据截至 2026-12-17", "Offline edition · Updated 2026-12-17"],
  ["核对 RA-L 在 2026-12-14 至 2026-12-17 的新登记、元数据更新与 12 月及以后卷期，新增 1 篇以机器人抓取为主要问题的论文；T-ASE、T-RO 保留 12 月 14 日快照。原先 159 篇与软体抓取批次的回收站记录保持不变。默认清单为 530 篇，回收站为 187 篇。恢复或删除后，搜索、统计和导出会随之更新。", "reviews new RA-L registrations, metadata updates and December or later issues from 2026-12-14 to 2026-12-17, adding 1 paper whose main research problem is robot grasping. T-ASE and T-RO retain their December 14 snapshots. The original 159-paper recycle bin and the soft-grasping batch are unchanged. The default collection has 530 papers and the recycle bin has 187. Search, statistics and exports follow your restore and delete choices."],
+ ['再次点击清除所有勾选','Click again to clear all selections'],
  ['核对 RA-L、T-ASE、T-RO 在 2026-11-12 至 2026-12-14 新登记的期刊论文与 12 月卷期，新增 6 篇以机器人抓取为主要问题的论文，追加在原清单之后；原先 159 篇与软体抓取批次的回收站记录保持不变。默认清单为 529 篇，回收站为 187 篇。恢复或删除后，搜索、统计和导出会随之更新。','reviews RA-L, T-ASE and T-RO papers registered from 2026-11-12 to 2026-12-14 and the December issues, adding 6 papers whose main research problem is robot grasping after the existing collection. The original 159-paper recycle bin and the soft-grasping batch are unchanged. The default collection has 529 papers and the recycle bin has 187. Search, statistics and exports follow your restore and delete choices.'],
  ['收录主会与期刊论文，排除全身抓取、衣物抓取、手内操作与触觉输入。','Main-conference and journal papers; excluding whole-body grasping, garment grasping, in-hand manipulation and tactile inputs.'],
  ['排除范围','Excluded research'],
@@ -38442,6 +38443,9 @@ window.GRASP_DATA = {
  const I=window.GraspI18n||{text:v=>String(v??''),getLanguage:()=> 'zh',setLanguage(){},apply(){},observe(){}};
  const collection=M.create(P,localStore,M.collectionOptions(D,P));let toastTimer=null,undoKey=null;
  const state={query:'',tier:'all',conferences:[...C.conferences],years:[...C.years],topic:'',sort:'newest',page:0};
+ // Venue presets toggle: clicking the active preset again clears every venue checkbox.
+ const venueGroup=g=>g==='journal'?C.journalVenues:g==='conference'?C.conferenceVenues:C.conferences;
+ const venueGroupActive=g=>{const venues=venueGroup(g);return state.conferences.length===venues.length&&venues.every(v=>state.conferences.includes(v));};
  let filtered=[],view='papers',binQuery='',purgeTarget=null,purgeBusy=false;
  const localServer=location.protocol==='http:'&&['127.0.0.1','localhost'].includes(location.hostname);
  const esc=v=>I.text(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -38496,7 +38500,7 @@ window.GRASP_DATA = {
   $('search').value=state.query;$('topic').value=state.topic;$('sort').value=state.sort;
   document.querySelectorAll('[name=tier]').forEach(x=>x.checked=x.value===state.tier);
   document.querySelectorAll('[data-conference]').forEach(x=>x.checked=state.conferences.includes(x.dataset.conference));
-  document.querySelectorAll('[data-venue-group]').forEach(x=>{const venues=x.dataset.venueGroup==='journal'?C.journalVenues:x.dataset.venueGroup==='conference'?C.conferenceVenues:C.conferences;x.setAttribute('aria-pressed',String(state.conferences.length===venues.length&&venues.every(v=>state.conferences.includes(v))));});
+  document.querySelectorAll('[data-venue-group]').forEach(x=>{const active=venueGroupActive(x.dataset.venueGroup);x.setAttribute('aria-pressed',String(active));if(active)x.setAttribute('title','再次点击清除所有勾选');else x.removeAttribute('title');});
   document.querySelectorAll('[data-year]').forEach(x=>x.setAttribute('aria-pressed',String(state.years.includes(Number(x.dataset.year)))));
  }
  function syncURL(){const q=new URLSearchParams();if(state.query)q.set('q',state.query);if(state.tier!=='all')q.set('tier',state.tier);if(state.conferences.length!==C.conferences.length)q.set('conf',state.conferences.join(','));if(state.years.length!==C.years.length)q.set('year',state.years.join(','));if(state.topic)q.set('topic',state.topic);if(state.sort!=='newest')q.set('sort',state.sort);const next=location.protocol==='file:'?'#'+view+(q.size?'?'+q.toString():''):location.pathname+(q.size?'?'+q.toString():'')+'#'+view;try{history.replaceState(null,'',next);}catch{}}
@@ -38589,7 +38593,7 @@ window.GRASP_DATA = {
  document.addEventListener('change',e=>{if(e.target.matches('[name=tier]')){state.tier=e.target.value;state.page=0;apply();}if(e.target.matches('[data-conference]')){state.conferences=Array.from(document.querySelectorAll('[data-conference]:checked'),x=>x.dataset.conference);state.page=0;apply();}});
  document.addEventListener('click',e=>{
   const x=e.target.closest('button,a');if(!x)return;
-  if(x.dataset.venueGroup){state.conferences=[...(x.dataset.venueGroup==='journal'?C.journalVenues:x.dataset.venueGroup==='conference'?C.conferenceVenues:C.conferences)];state.page=0;apply();return;}
+  if(x.dataset.venueGroup){const group=x.dataset.venueGroup;state.conferences=venueGroupActive(group)?[]:[...venueGroup(group)];state.page=0;apply();return;}
   if(x.dataset.language){I.setLanguage(x.dataset.language);$('toast').hidden=true;apply();navigate(view);renderScreening();I.apply(document);return;}
   if(x.dataset.view){e.preventDefault();navigate(x.dataset.view,true);}
   if(x.hasAttribute('data-year')){const y=Number(x.dataset.year);state.years=state.years.includes(y)?state.years.filter(v=>v!==y):[...state.years,y].sort();state.page=0;apply();}

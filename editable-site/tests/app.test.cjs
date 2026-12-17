@@ -20,6 +20,13 @@ function boot(saved=new Map(),hash='#papers',data=D,options={}){
  app.click('venueGroup','journal');assert.equal(app.nodes.get('result-count').textContent,219);assert.equal(app.tools.read_grasp_statistics.execute({}).conferences.ICRA,0);assert.match(app.nodes.get('journal-options').innerHTML,/T-ASE/);
  app.click('venueGroup','conference');assert.equal(app.nodes.get('result-count').textContent,D.rows.length-219);assert.equal(app.tools.read_grasp_statistics.execute({}).conferences['RA-L'],0);
  app.click('venueGroup','all');assert.equal(app.nodes.get('result-count').textContent,D.rows.length);
+ // Clicking the active preset again clears every venue checkbox; an inactive preset selects its group.
+ app.click('venueGroup','all');assert.equal(app.nodes.get('result-count').textContent,0);assert.match(app.nodes.get('active-filters').innerHTML,/未选择会议或期刊/);
+ app.click('venueGroup','journal');assert.equal(app.nodes.get('result-count').textContent,219);
+ app.click('venueGroup','journal');assert.equal(app.nodes.get('result-count').textContent,0);
+ app.click('venueGroup','conference');assert.equal(app.nodes.get('result-count').textContent,D.rows.length-219);
+ app.click('venueGroup','conference');assert.equal(app.nodes.get('result-count').textContent,0);
+ app.click('venueGroup','all');assert.equal(app.nodes.get('result-count').textContent,D.rows.length);
  const chosen=app.tools.filter_grasp_papers.execute({conferences:['ICRA'],query:'HOGraspFlow'});assert.equal(chosen.total,1);const id=chosen.papers[0].id;
  assert.match(app.nodes.get('paper-list').innerHTML,/href="https:\/\/arxiv.org\/abs\/2509.16871"/);assert.ok(app.tools.read_grasp_statistics.execute({}).keywords.length);assert.match(app.nodes.get('keyword-chart').innerHTML,/grasping/);
  app.click('delete',id);assert.equal(app.nodes.get('result-count').textContent,0);assert.equal(app.nodes.get('removed-count').textContent,1);assert.equal(app.nodes.get('removed-shortcut').hidden,false);assert.equal(app.nodes.get('removed-empty').hidden,true);assert.match(app.nodes.get('toast').innerHTML,/撤销/);assert.equal(app.tools.read_grasp_statistics.execute({}).keywords.length,0);

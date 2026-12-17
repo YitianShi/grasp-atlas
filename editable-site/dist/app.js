@@ -5,6 +5,9 @@
  const I=window.GraspI18n||{text:v=>String(v??''),getLanguage:()=> 'zh',setLanguage(){},apply(){},observe(){}};
  const collection=M.create(P,localStore,M.collectionOptions(D,P));let toastTimer=null,undoKey=null;
  const state={query:'',tier:'all',conferences:[...C.conferences],years:[...C.years],topic:'',sort:'newest',page:0};
+ // Venue presets toggle: clicking the active preset again clears every venue checkbox.
+ const venueGroup=g=>g==='journal'?C.journalVenues:g==='conference'?C.conferenceVenues:C.conferences;
+ const venueGroupActive=g=>{const venues=venueGroup(g);return state.conferences.length===venues.length&&venues.every(v=>state.conferences.includes(v));};
  let filtered=[],view='papers',binQuery='',purgeTarget=null,purgeBusy=false;
  const localServer=location.protocol==='http:'&&['127.0.0.1','localhost'].includes(location.hostname);
  const esc=v=>I.text(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -59,7 +62,7 @@
   $('search').value=state.query;$('topic').value=state.topic;$('sort').value=state.sort;
   document.querySelectorAll('[name=tier]').forEach(x=>x.checked=x.value===state.tier);
   document.querySelectorAll('[data-conference]').forEach(x=>x.checked=state.conferences.includes(x.dataset.conference));
-  document.querySelectorAll('[data-venue-group]').forEach(x=>{const venues=x.dataset.venueGroup==='journal'?C.journalVenues:x.dataset.venueGroup==='conference'?C.conferenceVenues:C.conferences;x.setAttribute('aria-pressed',String(state.conferences.length===venues.length&&venues.every(v=>state.conferences.includes(v))));});
+  document.querySelectorAll('[data-venue-group]').forEach(x=>{const active=venueGroupActive(x.dataset.venueGroup);x.setAttribute('aria-pressed',String(active));if(active)x.setAttribute('title','再次点击清除所有勾选');else x.removeAttribute('title');});
   document.querySelectorAll('[data-year]').forEach(x=>x.setAttribute('aria-pressed',String(state.years.includes(Number(x.dataset.year)))));
  }
  function syncURL(){const q=new URLSearchParams();if(state.query)q.set('q',state.query);if(state.tier!=='all')q.set('tier',state.tier);if(state.conferences.length!==C.conferences.length)q.set('conf',state.conferences.join(','));if(state.years.length!==C.years.length)q.set('year',state.years.join(','));if(state.topic)q.set('topic',state.topic);if(state.sort!=='newest')q.set('sort',state.sort);const next=location.protocol==='file:'?'#'+view+(q.size?'?'+q.toString():''):location.pathname+(q.size?'?'+q.toString():'')+'#'+view;try{history.replaceState(null,'',next);}catch{}}
@@ -152,7 +155,7 @@
  document.addEventListener('change',e=>{if(e.target.matches('[name=tier]')){state.tier=e.target.value;state.page=0;apply();}if(e.target.matches('[data-conference]')){state.conferences=Array.from(document.querySelectorAll('[data-conference]:checked'),x=>x.dataset.conference);state.page=0;apply();}});
  document.addEventListener('click',e=>{
   const x=e.target.closest('button,a');if(!x)return;
-  if(x.dataset.venueGroup){state.conferences=[...(x.dataset.venueGroup==='journal'?C.journalVenues:x.dataset.venueGroup==='conference'?C.conferenceVenues:C.conferences)];state.page=0;apply();return;}
+  if(x.dataset.venueGroup){const group=x.dataset.venueGroup;state.conferences=venueGroupActive(group)?[]:[...venueGroup(group)];state.page=0;apply();return;}
   if(x.dataset.language){I.setLanguage(x.dataset.language);$('toast').hidden=true;apply();navigate(view);renderScreening();I.apply(document);return;}
   if(x.dataset.view){e.preventDefault();navigate(x.dataset.view,true);}
   if(x.hasAttribute('data-year')){const y=Number(x.dataset.year);state.years=state.years.includes(y)?state.years.filter(v=>v!==y):[...state.years,y].sort();state.page=0;apply();}
